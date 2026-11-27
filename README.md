@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**ybouilla/ybouilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Yannick 👋
 
-Here are some ideas to get you started:
+**AI Engineer: healthcare ML, federated learning & GenAI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have 6 years of experience building ML and deep learning systems for medical data, from research prototypes to software deployed in hospitals. I currently work at [Inria](https://www.inria.fr).
+
+### 🔬 What I work on
+- **Federated learning:** core contributor to [Fed-BioMed](https://github.com/fedbiomed/fedbiomed) for 5 years. It is an open-source federated learning platform deployed across several hospital networks (Python, PyTorch, gRPC, Docker).
+- **Medical imaging:** 3D U-Net segmentation, PACS/DICOM pipelines with anonymization and GDPR compliance.
+- **GenAI:** RAG and multi-agent systems for medical documents and hospital protocols (LangChain, LangGraph).
+- **MLOps & data engineering:** FastAPI, Docker, CI/CD, testing, MLflow, Airflow, dbt, SQL.
+
+### 📌 Highlights
+- 🏥 **Fed-BioMed:** [my merged contributions](https://github.com/fedbiomed/fedbiomed/pulls?q=is%3Apr+author%3Aybouilla+is%3Amerged)
+- 📄 **Publications:** [Paper 1 title](LINK) · [Paper 2 title](LINK)
+- 🔁 **[incremental_pipeline](https://github.com/ybouilla/incremental_pipeline):** containerized data pipeline covering generation, validation, transformation, storage and tests
+- 🧩 **[federated-k-means](https://github.com/ybouilla/federated-k-means):** federated k-means explained step by step
+
+### 🛠️ Stack
+`Python` `PyTorch` `scikit-learn` `LangChain` `LangGraph` `FastAPI` `Flask` `React` `Docker` `MLflow` `Airflow` `dbt` `SQL`
+
+### 📫 Contact
+🌐 [ybouilla.github.io](https://ybouilla.github.io) · 💼 [LinkedIn](LINK) · ✉️ EMAIL
+
+*Open to senior AI engineering roles and freelance missions.*
