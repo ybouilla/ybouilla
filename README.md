@@ -4,11 +4,11 @@
 
 **AI Engineer: healthcare ML, federated learning & GenAI**
 
-I have 6 years of experience building ML and deep learning systems for medical data, from research prototypes to software deployed in hospitals. I currently work at [Inria](https://www.inria.fr).
+I have 6 years of experience building ML and deep learning systems for medical data, from research prototypes to software deployed in hospitals. I am currently open to new jobs oppportunities.
 
 ### 🔬 What I work on
-- **Federated learning:** core contributor to [Fed-BioMed](https://github.com/fedbiomed/fedbiomed) for 5 years. It is an open-source federated learning platform deployed across several hospital networks (Python, PyTorch, gRPC, Docker).
-- **Medical imaging:** 3D U-Net segmentation, PACS/DICOM pipelines with anonymization and GDPR compliance.
+- **Federated learning & softwares:** core contributor to [Fed-BioMed](https://github.com/fedbiomed/fedbiomed) for 5 years. It is an open-source federated learning platform deployed across several hospital networks (Python, PyTorch, gRPC, Docker).
+- **Computer vision & imaging:** 3D U-Net segmentation, PACS/DICOM pipelines with anonymization and GDPR compliance.
 - **GenAI:** RAG and multi-agent systems for medical documents and hospital protocols (LangChain, LangGraph).
 - **MLOps & data engineering:** FastAPI, Docker, CI/CD, testing, MLflow, Airflow, dbt, SQL.
 
@@ -22,6 +22,6 @@ I have 6 years of experience building ML and deep learning systems for medical d
 `Python` `PyTorch` `scikit-learn` `LangChain` `LangGraph` `FastAPI` `Flask` `React` `Docker` `MLflow` `Airflow` `dbt` `SQL`
 
 ### 📫 Contact
-🌐 [ybouilla.github.io](https://ybouilla.github.io) · 💼 [LinkedIn](LINK) · ✉️ EMAIL
+🌐 [ybouilla.github.io](https://ybouilla.github.io) · 💼 [LinkedIn](LINK) · ✉️ [email](yannickbouillard2@gmail.com)
 
 *Open to senior AI engineering roles and freelance missions.*
