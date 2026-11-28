@@ -14,7 +14,6 @@ I have 6 years of experience building ML and deep learning systems for medical d
 
 ### 📌 Highlights
 - 🏥 **Fed-BioMed:** [my merged contributions](https://github.com/fedbiomed/fedbiomed/pulls?q=is%3Apr+author%3Aybouilla+is%3Amerged)
-- 📄 **Publications:** [Paper 1 title](LINK) · [Paper 2 title](LINK)
 - 🔁 **[incremental_pipeline](https://github.com/ybouilla/incremental_pipeline):** containerized data pipeline covering generation, validation, transformation, storage and tests
 - 🧩 **[federated-k-means](https://github.com/ybouilla/federated-k-means):** federated k-means explained step by step
 
